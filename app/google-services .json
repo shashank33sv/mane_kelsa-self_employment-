@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "849510349800",
+    "firebase_url": "https://manekelsa-945f3-default-rtdb.firebaseio.com",
+    "project_id": "manekelsa-945f3",
+    "storage_bucket": "manekelsa-945f3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849510349800:android:bdd79c7851a77a2a2f025d",
+        "android_client_info": {
+          "package_name": "com.example.happybirthday"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaDT5lJmTZuCeiMq7QKLZ9MtLFA6Pj0kA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849510349800:android:5b852a23ffd92c722f025d",
+        "android_client_info": {
+          "package_name": "com.example.mane_kelsa_android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaDT5lJmTZuCeiMq7QKLZ9MtLFA6Pj0kA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

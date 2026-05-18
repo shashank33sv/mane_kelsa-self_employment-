@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#F8F7FC"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Choose Role"
+        android:textColor="#FF6B6B"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="How would you like to continue?"
+        android:textColor="#6B7280" />
+
+    <Button
+        android:id="@+id/btnLookingForHelp"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginTop="64dp"
+        android:backgroundTint="#10AC84"
+        android:text="I am looking for Help\n(ನಾನು ಕೆಲಸಗಾರರನ್ನು ಹುಡುಕುತ್ತಿದ್ದೀನಿ)"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnAmAWorker"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#FF6B6B"
+        android:text="I am a Worker\n(ನಾನು ಕೆಲಸಗಾರ)"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

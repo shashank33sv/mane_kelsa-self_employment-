@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">Mane-Kelsa (ಮನೆ-ಕೆಲಸ)</string>
+    <string name="welcome">Welcome to Mane-Kelsa\n(ಮನೆ-ಕೆಲಸ ಗೆ ಸ್ವಾಗತ)</string>
+    <string name="subtitle">Quick local hiring. No middlemen.\n(ತ್ವರಿತ ಸ್ಥಳೀಯ ನೇಮಕಾತಿ. ಮಧ್ಯವರ್ತಿಗಳಿಲ್ಲ.)</string>
+    <string name="i_am_worker">I am a Worker\n(ನಾನು ಕೆಲಸಗಾರ)</string>
+    <string name="i_am_employer">I am looking for Help\n(ನಾನು ಕೆಲಸಗಾರರನ್ನು ಹುಡುಕುತ್ತಿದ್ದೇನೆ)</string>
+
+    <string name="quick_hiring">✔ Quick Hiring (ತ್ವರಿತ ನೇಮಕಾತಿ)</string>
+    <string name="trusted_workers">✔ Trusted Workers (ನಂಬಿಕಸ್ತ ಕೆಲಸಗಾರರು)</string>
+    <string name="no_middlemen">✔ No Middlemen (ಮಧ್ಯವರ್ತಿಗಳಿಲ್ಲ)</string>
+
+    <string name="worker_login">Worker Login (ಕೆಲಸಗಾರರ ಲಾಗಿನ್)</string>
+    <string name="employer_login">Employer Login (ಮಾಲೀಕರ ಲಾಗಿನ್)</string>
+    <string name="phone_number">Phone Number (ಫೋನ್ ಸಂಖ್ಯೆ)</string>
+    <string name="password">Password (ಪಾಸ್‌ವರ್ಡ್)</string>
+    <string name="login">Login (ಲಾಗಿನ್)</string>
+    <string name="register_now">Register Now (ನೋಂದಾಯಿಸಿ)</string>
+
+    <string name="create_worker_profile">Create Worker Profile\n(ಕೆಲಸಗಾರರ ಪ್ರೊಫೈಲ್ ರಚಿಸಿ)</string>
+    <string name="full_name">Full Name (ಪೂರ್ಣ ಹೆಸರು)</string>
+    <string name="skill_hint">Skill e.g. Electrician (ಕೆಲಸದ ಪ್ರಕಾರ)</string>
+    <string name="locality_hint">Locality (ನಿಮ್ಮ ಏರಿಯಾ)</string>
+    <string name="daily_rate">Daily Rate ₹ (ದಿನದ ಕೂಲಿ)</string>
+
+    <string name="dashboard">Dashboard (ಡ್ಯಾಶ್‌ಬೋರ್ಡ್)</string>
+    <string name="find_helpers">Find Helpers (ಕೆಲಸಗಾರರನ್ನು ಹುಡುಕಿ)</string>
+    <string name="active_status">Active Status (ಲಭ್ಯತೆಯ ಸ್ಥಿತಿ)</string>
+    <string name="available">Available (ಲಭ್ಯವಿದ್ದಾರೆ)</string>
+    <string name="offline">Offline (ಲಭ್ಯವಿಲ್ಲ)</string>
+    <string name="call_now">Call Now (ಕರೆ ಮಾಡಿ)</string>
+    <string name="verified">Verified (ದೃಢೀಕರಿಸಲಾಗಿದೆ)</string>
+
+    <string name="search_hint">Search area or skill... (ಹುಡುಕಿ...)</string>
+    <string name="no_workers">No workers found in this area.\n(ಈ ಭಾಗದಲ್ಲಿ ಯಾರೂ ಲಭ್ಯವಿಲ್ಲ.)</string>
+
+    <string name="skill_cleaner">Cleaner (ಗುಡಿಸುವವರು)</string>
+    <string name="skill_plumber">Plumber (ಪ್ಲಂಬರ್)</string>
+    <string name="skill_electrician">Electrician (ಎಲೆಕ್ಟ್ರಿಷಿಯನ್)</string>
+    <string name="rupees_per_day">₹/day (₹/ದಿನ)</string>
+
+    <string name="nav_home">Home (ಮುಖಪುಟ)</string>
+    <string name="nav_find">Find (ಹುಡುಕಿ)</string>
+    <string name="nav_status">Status (ಸ್ಥಿತಿ)</string>
+    <string name="nav_profile">Profile (ಪ್ರೊಫೈಲ್)</string>
+    <string name="available_today">Available Today? (ಇಂದು ಲಭ್ಯವಿದ್ದೀರಾ?)</string>
+    <string name="connection_failed">Connection failed. Please try again. (ಸಂಪರ್ಕ ವಿಫಲವಾಗಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.)</string>
+
+    <string name="profession_label">Profession (ವೃತ್ತಿ)</string>
+    <string name="experience_label">Experience in years (ಅನುಭವ)</string>
+    <string name="skills_label">Skills (ಕೌಶಲ್ಯಗಳು)</string>
+    <string name="location_label">Location (ಸ್ಥಳ)</string>
+    <string name="daily_wage_label">Daily Wage (ದಿನದ ಕೂಲಿ)</string>
+    <string name="about_me_label">About Me (ನನ್ನ ಬಗ್ಗೆ)</string>
+    <string name="upload_photo">Upload Profile Photo (ಫೋಟೋ ಅಪ್ಲೋಡ್ ಮಾಡಿ)</string>
+    <string name="upload_aadhaar">Upload Aadhaar (ಆಧಾರ್ ಕಾರ್ಡ್ ಅಪ್ಲೋಡ್ ಮಾಡಿ)</string>
+    <string name="save_profile_btn">Save &amp; Continue (ಉಳಿಸಿ ಮತ್ತು ಮುಂದುವರಿಯಿರಿ)</string>
+    <string name="back_btn">Back (ಹಿಂದಕ್ಕೆ)</string>
+</resources>
